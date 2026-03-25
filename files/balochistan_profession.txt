@@ -1,0 +1,17 @@
+Businessman  
+Politician  
+Teacher  
+Journalist  
+Doctor  
+Engineer  
+Lawyer  
+Businessman  
+Politician  
+Teacher  
+Journalist  
+Doctor  
+Engineer  
+Lawyer  
+Businessman  
+Politician  
+Businessman

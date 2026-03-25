@@ -1,0 +1,43 @@
+Teacher
+Engineer
+Doctor
+Lawyer
+Journalist
+Accountant
+Architect
+Nurse
+Pharmacist
+Pilot
+Chef
+Artist
+Dentist
+Scientist
+Police Officer
+Electrician
+Carpenter
+Plumber
+Mechanic
+Software Developer
+Graphic Designer
+Musician
+Farmer
+Entrepreneur
+Banker
+Real Estate Agent
+Social Worker
+Veterinarian
+Firefighter
+Translator
+Librarian
+Psychologist
+Photographer
+Fashion Designer
+Teacher Assistant
+Chef
+Economist
+Coach
+Actor
+Makeup Artist
+Biologist
+Geologist
+Courier

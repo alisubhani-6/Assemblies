@@ -1,0 +1,25 @@
+Teacher
+Engineer
+Doctor
+Lawyer
+Farmer
+Businessman
+Accountant
+Nurse
+Journalist
+Police Officer
+Politician
+Electrician
+Mechanic
+Artist
+Architect
+Scientist
+Chef
+Driver
+Banker
+Carpenter
+Pharmacist
+Pilot
+Software Developer
+Designer
+Consultant
